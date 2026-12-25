@@ -2,7 +2,7 @@
 
 A clean way to view and edit .md files. Double-click one and you see the formatted page, not the symbols. Click any part and its Markdown shows up right there so you can change it. Click away and it is a page again.
 
-![A .md file open in Inkstone, with a checklist and a table](docs/screenshot.png)
+![A .md file open in Inkstone, with a title, section headings and a checklist](docs/screenshot.png)
 
 - **One view.** No split screen with code on the left and a preview on the right.
 - **It never reformats your file.** Open a file and save it without a change, and it is identical down to the byte.
